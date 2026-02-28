@@ -1,0 +1,17 @@
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar código
+        uses: actions/checkout@v3
+
+      - name: Instalar dependencias
+        run: echo "Instalando dependencias..."
+
+      - name: Ejecutar pruebas
+        run: echo "Ejecutando pruebas..."
